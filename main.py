@@ -12,7 +12,7 @@ mocking punchline, no stock alarm/traffic cliche.
 
 import os
 
-# The winning excuse (17 words, 78 characters).
+# The winning excuse (17 words, 76 characters).
 EXCUSE = (
     "Sorry I'm late. My cat sat on my face until 9:40 "
     "and I decided not to argue."
